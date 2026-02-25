@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jackeline’s Recipe Homepage</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: cursive;
+      background-color: #69c872;
+      text-align: center;
+    }
+    h1 {
+      background: white;
+      border: 5px solid #10857a;
+      color: #117823;
+      padding: 10px;
+    }
+    .slideshow-container {
+      position: relative;
+      max-width: 600px;
+      margin: auto;
+    }
+    .slides {
+      display: none;
+    }
+    .slides img {
+      width: 100%;
+      border-radius: 20px;
+      border: 5px solid #e24a4a;
+    }
+    /* Navigation dots */
+    .dot-container {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .dot {
+      height: 15px;
+      width: 15px;
+      margin: 5px;
+      background-color: #d598ff;
+      border-radius: 50%;
+      display: inline-block;
+      cursor: pointer;
+    }
+    .active {
+      background-color: #7d96f3;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🍴 Welcome to Jackeline’s Recipe Collection</h1>
+
+<div class="slideshow-container">
+  <!-- Margarita -->
+  <div class="slides">
+    <a href="Margarita.html">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKSSeI0y-RUJE2a1uWkome9vNl5cy1jYTv9l93vIZJdW-hCYnvQfIBBYkdIw&s width.jpg" alt="Lime Margarita">
+    </a>
+  </div>
+
+  <!-- Piña Colada -->
+  <div class="slides">
+    <a href="Piña Colada.html">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC55owQ9FlD8lIe_QH3ASK0kvtGPBb6xc6DK1zdBJEIFc-G0Tn_9k_vJLhJWI&s 300px hight.jpg" alt="Piña Colada">
+    </a>
+  </div>
+
+  <!-- Raspberry Oreo -->
+  <div class="slides">
+    <a href="Raspberry Oreo.html">
+      <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR9kVk-ug2HoyvpvnzBEgBew7IOyq_rDnMflb_edBronJjyq7Juc7hwvy0FQ&s 300px high.jpgalt="Raspberry Oreo Dessert
+    </a>
+  </div>
+
+  <!-- Burger -->
+  <div class="slides
+   <a href="Hamburger recipe.html'>
+      <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5TnEQ1BUXFpBnEKxXi1NaIhbpBK894FIXr8mjVEJ-DwD-hdFdntlgrMgyGg&s 300px hight.jpg alt="Classic Burger">
+    </a>
+  </div>
+</div>
+
+<div class="dot-container">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("slides");
+  let dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 3000); // Change image every 3 seconds
+}
+</script>
+
+</body>
+</html>
